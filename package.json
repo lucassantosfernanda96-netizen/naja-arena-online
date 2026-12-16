@@ -1,0 +1,8 @@
+{
+  "name": "naja-arena-online",
+  "version": "1.0.0",
+  "description": "Servidor online do jogo Naja Arena",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
